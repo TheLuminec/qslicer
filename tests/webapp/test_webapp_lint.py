@@ -360,7 +360,7 @@ def test_qs012_positive(line, message, hint):
     findings = check(f"qc = QuantumCircuit(3, 3)\n{line}\nqc.measure_all()\n")
     qs = only(findings, "QS012")
     assert len(qs) == 1 and qs[0]["line"] == 3 and qs[0]["severity"] == "error"
-    assert message in qs[0]["message"] and "2.6.0" in qs[0]["message"]
+    assert message in qs[0]["message"] and "2.6.3" in qs[0]["message"]
     assert hint in qs[0]["hint"]
 
 
@@ -405,7 +405,7 @@ def test_qs012_leaves_removed_apis_to_qs011(line):
 def test_qs013_positive(line, message, hint):
     qs = only(check(f"qc = QuantumCircuit(3, 3)\n{line}\nqc.measure_all()\n"), "QS013")
     assert len(qs) == 1 and qs[0]["severity"] == "error"
-    assert message in qs[0]["message"] and "2.6.0" in qs[0]["message"] and hint in qs[0]["hint"]
+    assert message in qs[0]["message"] and "2.6.3" in qs[0]["message"] and hint in qs[0]["hint"]
 
 
 def test_qs013_reads_parameters_annotated_quantumcircuit():
