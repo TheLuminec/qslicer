@@ -596,7 +596,7 @@ def _check_removed_api(tree: ast.AST) -> List[Dict[str, Any]]:
     return visitor.findings
 
 
-# QS011: Qiskit APIs that no longer exist (checked against Qiskit 2.6.0), with what
+# QS011: Qiskit APIs that no longer exist (checked against Qiskit 2.6.3), with what
 # replaces them. c_if and execute keep their own codes, QS008 and QS009.
 _REMOVED_METHODS = {
     "u1": "p(theta, qubit)", "u2": "u(pi/2, phi, lam, qubit)", "u3": "u(theta, phi, lam, qubit)",

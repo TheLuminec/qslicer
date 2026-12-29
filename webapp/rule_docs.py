@@ -86,7 +86,7 @@ DOCS: Dict[str, Dict[str, Optional[str]]] = {
                          "qc.h(0)\nqc.measure(0, 0)\njob = AerSimulator().run(qc)\n",
     },
     "QS011": {
-        "explain": "A method, name or module that older Qiskit had and Qiskit 2.6.0 does not: "
+        "explain": "A method, name or module that older Qiskit had and Qiskit 2.6.3 does not: "
                    "u1/u2/u3, cu1, cnot, toffoli, iden, bind_parameters, Aer from qiskit, "
                    "qiskit.extensions, ... The hint names the replacement.",
         "limits": "A fixed list of removed APIs; names that never existed are QS012/QS013's.",
